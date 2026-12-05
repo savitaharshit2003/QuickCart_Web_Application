@@ -1,0 +1,67 @@
+:root {
+  /* Surface & Canvas */
+  --bg-canvas: #f4f6fb;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eef2f7;
+  --bg-muted: #f8fafc;
+  --bg-hero-start: #0c831f;
+  --bg-hero-end: #15a32d;
+
+  /* Brand & Accents (Blinkit/Zepto-inspired crisp high-contrast) */
+  --brand-primary: #0c831f;
+  --brand-primary-hover: #096918;
+  --brand-primary-soft: #e8f6ea;
+  --brand-primary-border: #9ee0a8;
+  --brand-accent: #f8cb46;
+  --brand-accent-soft: #fef7dc;
+  --brand-accent-ink: #5a4200;
+
+  /* Text Ink */
+  --ink-primary: #101828;
+  --ink-secondary: #475467;
+  --ink-muted: #667085;
+  --ink-subtle: #98a2b3;
+  --ink-inverse: #ffffff;
+
+  /* Semantic Status */
+  --status-danger: #d92d20;
+  --status-danger-soft: #fef3f2;
+  --status-danger-border: #fecdca;
+  --status-warning: #b54708;
+  --status-warning-soft: #fffaeb;
+  --status-warning-border: #fedf89;
+  --status-info: #175cd3;
+  --status-info-soft: #eff8ff;
+  --status-info-border: #b2ddff;
+  --status-success: #067647;
+  --status-success-soft: #ecfdf3;
+
+  /* Borders & Shadows */
+  --border-light: #e4e7ec;
+  --border-medium: #d0d5dd;
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-sm: 0 2px 6px rgba(16, 24, 40, 0.06);
+  --shadow-md: 0 8px 24px rgba(16, 24, 40, 0.1);
+  --shadow-lg: 0 16px 40px rgba(16, 24, 40, 0.16);
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout */
+  --header-height: 74px;
+  --container-max: 1320px;
+  --z-sticky: 40;
+  --z-dropdown: 60;
+  --z-drawer: 80;
+  --z-modal: 100;
+  --z-toast: 120;
+}

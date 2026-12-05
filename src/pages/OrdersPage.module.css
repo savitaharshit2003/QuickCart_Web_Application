@@ -1,0 +1,188 @@
+.page {
+  padding-top: 22px;
+  padding-bottom: 96px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.subtitle {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  margin-top: 2px;
+}
+
+.empty {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 48px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink-secondary);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.orderCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.orderCard:hover {
+  border-color: var(--brand-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.idGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.orderId {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.dot {
+  color: var(--ink-subtle);
+}
+
+.date {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+.statusPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.statusPlaced {
+  background: var(--status-info-soft);
+  color: var(--status-info);
+}
+
+.statusPacked {
+  background: var(--brand-accent-soft);
+  color: var(--brand-accent-ink);
+}
+
+.statusOut {
+  background: #f4f3ff;
+  color: #5925dc;
+}
+
+.statusDelivered {
+  background: var(--status-success-soft);
+  color: var(--status-success);
+}
+
+.storeLine {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+}
+
+.itemsPreview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.itemChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--bg-muted);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xs);
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.moreChip {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  padding: 4px 6px;
+}
+
+.cardBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-light);
+}
+
+.totalGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.totalPaid {
+  font-weight: 800;
+  font-size: 14.5px;
+}
+
+.savedTag {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--brand-primary);
+  background: var(--brand-primary-soft);
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+}
+
+.trackCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand-primary);
+}

@@ -1,0 +1,240 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(16, 24, 40, 0.55);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: var(--z-modal);
+}
+
+.modal {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 24px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-subtle);
+  border-radius: var(--radius-pill);
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 24px;
+}
+
+.artBox {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  min-height: 240px;
+  border: 1px solid var(--border-light);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.metaTop {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.categoryTag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--brand-primary);
+  background: var(--brand-primary-soft);
+  padding: 3px 8px;
+  border-radius: var(--radius-pill);
+}
+
+.etaTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--brand-accent-soft);
+  color: var(--brand-accent-ink);
+  padding: 3px 8px;
+  border-radius: var(--radius-pill);
+}
+
+.brand {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.desc {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+}
+
+.storeInfo {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  background: var(--bg-muted);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+}
+
+.variantsSection {
+  margin-top: 6px;
+}
+
+.variantsLabel {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  margin-bottom: 8px;
+}
+
+.variantCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(126px, 1fr));
+  gap: 8px;
+}
+
+.variantCard {
+  text-align: left;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.variantCardActive {
+  border-color: var(--brand-primary);
+  background: var(--brand-primary-soft);
+}
+
+.variantCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 12.5px;
+}
+
+.vDiscount {
+  font-size: 10px;
+  color: #175cd3;
+  font-weight: 800;
+}
+
+.variantPrices {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.vMrp {
+  font-size: 11px;
+  color: var(--ink-subtle);
+  text-decoration: line-through;
+}
+
+.vStock {
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.actionBar {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.selectedPrice {
+  display: flex;
+  flex-direction: column;
+}
+
+.mainPrice {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.mainMrp {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.stepper {
+  height: 40px;
+  min-width: 116px;
+  border-radius: var(--radius-sm);
+  background: var(--brand-primary);
+  color: var(--ink-inverse);
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px;
+  font-weight: 700;
+}
+
+.stepBtn {
+  background: transparent;
+  border: none;
+  color: inherit;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stepBtn:disabled {
+  opacity: 0.4;
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .artBox {
+    min-height: 160px;
+  }
+}
